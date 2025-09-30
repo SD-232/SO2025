@@ -27,7 +27,7 @@ public class Timers extends JFrame {
     private int cntDelay = 0;
     private int cntRate = 0;
 
-    // Таймеры (java.util.Timer)
+    
     private Timer timerFixedDelay;
     private Timer timerFixedRate;
     private Timer timerAtTime;
